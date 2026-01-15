@@ -1,0 +1,5 @@
+aws_region   = "us-east-1"
+ami_id       = "ami-07ff62358b87c7116"
+instance_type = "t3.micro"
+key_name     = "sanket"
+instance_name = "Terraform-EC2"
